@@ -1,0 +1,10 @@
+openai
+groq
+python-dotenv
+pydantic
+faiss-cpu
+numpy
+pandas
+pypdf
+tiktoken
+streamlit

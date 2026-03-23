@@ -1,1 +1,1 @@
-# AI-Career-Copilot-Multi-Agent-Placement-Assistant
+# AI Career Copilot
